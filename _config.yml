@@ -32,7 +32,7 @@ plugins:
 author:
   name: "Yuval Salant"
   avatar: "/files/yuval.jpg"
-  bio: "<span style=\"line-height: 1.2;\">Harold L. Stuart Professor<br> Managerial Economics & Decision Sciences<br>Kellogg School of Management<br>Northwestern University</span>"
+  bio: "<span style=\"line-height: 1.2;\">Harold L. Stuart Professor of Managerial Economics & Decision Sciences<br>Kellogg School of Management<br>Northwestern University</span>"
   links:
     - label: "Curriculum Vitae"
       icon: "fas fa-fw fa-file-pdf"
