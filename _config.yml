@@ -14,6 +14,9 @@ description: >-
 url: "https://ysalant.github.io"
 baseurl: ""
 
+# Google Search Console ownership verification (renders a meta tag in <head>).
+google_site_verification: "jYTkBeRyRif5bI0v8pkcejjHGHa3rytfRvYHXafkC-Q"
+
 # ===============================
 # THEME
 # ===============================
