@@ -4,8 +4,8 @@
 @charset "utf-8";
 
 $max-width: 1440px;
-$right-sidebar-width-narrow: 300px;
-$right-sidebar-width: 340px;
+$right-sidebar-width-narrow: 340px;
+$right-sidebar-width: 370px;
 
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
 @import "minimal-mistakes";
